@@ -108,4 +108,4 @@ The main objective of this project is to demonstrate how Excel can be used to tr
 
 **Unnati Lohakare**
 
-Aspiring Data Analyst | Excel | SQL | Power BI | Python
+Data Analyst Fresher | Excel | SQL | Power BI | Python
